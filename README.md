@@ -1,1 +1,27 @@
 # Tugas-Haki-RPL-M-FADIL-AL-FAROZ-
+
+A. Identitas Produk Perangkat Lunak
+1. Nama Aplikasi / Software: KasirKu
+2. Kategori Produk: Aplikasi Kasir 3. Deskripsi Singkat Fungsi Aplikasi:
+Aplikasi KasirKu dirancang untuk memudahkan kasir dalam mengelola data 
+penjualan harian. Aplikasi ini berfungsi untuk memproses pesanan, 
+memantau laporan penjualan, dan bisa melihat Riwayat transaksi 
+sebelumnya.
+B. Analisis Perlindungan HAKI Produk
+1. Hak Cipta (Copyright):
+0 Objek Yang Dilindungi:
+■ Kode Sumber (Source Code) Flutter/Dart untuk antarmuka pengguna
+(frontend) dan REST API Node.js (backend).
+■ Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Canva 
+(file layout, skema warna, dan ikon kustom).
+■ Dokumen Petunjuk Penggunaan (User Manual) berbentuk PDF 
+untuk kasir. ○ Pernyataan Hak Cipta: Hak Cipta © 2026 oleh M Fadil Al Faroz. Seluruh 
+hak dilindungi undang-undang.
+
+2. Merek (Trademark):
+0 Nama Brand: KasirKu
+○ Logo & Elemen Visual: Logo ikon berbentuk bendera dengan tangan 
+mengepal sembari memegang kebab dan dikelilingi oleh teks Republic 
+Kebab Premium.
+○ Fungsi Perlindungan: Mencegah pengembang lain membuat Website 
+kasir serupa dengan nama atau logo yang membingungkan konsumen.
