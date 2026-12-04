@@ -31,7 +31,6 @@ hak dilindungi undang-undang.
 Logo ikon berbentuk bendera dengan tangan 
 mengepal sembari memegang kebab dan dikelilingi oleh teks Republic 
 Kebab Premium.
-<h1 align="center">KasirKu</h1>
 
 <p align="center">
   <img src="WhatsApp%20Image%202026-11-13%20at%2008.03.21.jpeg"
