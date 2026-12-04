@@ -23,5 +23,10 @@ hak dilindungi undang-undang.
 ○ Logo & Elemen Visual: Logo ikon berbentuk bendera dengan tangan 
 mengepal sembari memegang kebab dan dikelilingi oleh teks Republic 
 Kebab Premium.
+<h1 align="center">KasirKu</h1>
+
+<p align="center">
+  <img src="WhatsApp Image 2026-11-13 at 08.03.21.jpeg" width="250" alt="Logo KasirKu">
+</p>
 ○ Fungsi Perlindungan: Mencegah pengembang lain membuat Website 
 kasir serupa dengan nama atau logo yang membingungkan konsumen.
