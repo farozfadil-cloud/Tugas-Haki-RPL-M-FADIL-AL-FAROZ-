@@ -26,7 +26,9 @@ Kebab Premium.
 <h1 align="center">KasirKu</h1>
 
 <p align="center">
-  <img src="WhatsApp Image 2026-11-13 at 08.03.21.jpeg" width="250" alt="Logo KasirKu">
+  <img src="WhatsApp%20Image%202026-11-13%20at%2008.03.21.jpeg"
+       width="250"
+       alt="Logo KasirKu">
 </p>
 ○ Fungsi Perlindungan: Mencegah pengembang lain membuat Website 
 kasir serupa dengan nama atau logo yang membingungkan konsumen.
